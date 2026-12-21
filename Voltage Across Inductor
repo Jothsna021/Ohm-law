@@ -1,0 +1,7 @@
+L = float(input("Enter inductance in Henry: "))
+di = float(input("Enter change in current: "))
+dt = float(input("Enter change in time: "))
+
+V = L * di / dt
+
+print("Inductor Voltage =", V, "Volts")
