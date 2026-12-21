@@ -1,0 +1,11 @@
+import math
+
+real_power = float(input("Enter real power (W): "))
+apparent_power = float(input("Enter apparent power (VA): "))
+
+pf = real_power / apparent_power
+
+angle = math.degrees(math.acos(pf))
+
+print("Power factor =", pf)
+print("Phase angle =", angle, "degrees")
