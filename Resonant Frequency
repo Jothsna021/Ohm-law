@@ -1,0 +1,8 @@
+import math
+
+L = float(input("Enter inductance in Henry: "))
+C = float(input("Enter capacitance in Farads: "))
+
+fr = 1 / (2 * math.pi * math.sqrt(L * C))
+
+print("Resonant Frequency =", fr, "Hz")
