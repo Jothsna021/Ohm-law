@@ -1,0 +1,6 @@
+B = float(input("Enter magnetic flux density in Tesla: "))
+A = float(input("Enter area in square meters: "))
+
+flux = B * A
+
+print("Magnetic Flux =", flux, "Weber")
