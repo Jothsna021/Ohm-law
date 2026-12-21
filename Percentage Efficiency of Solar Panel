@@ -1,0 +1,6 @@
+Pout = float(input("Enter output power: "))
+Pin = float(input("Enter input solar power: "))
+
+efficiency = (Pout / Pin) * 100
+
+print("Solar Panel Efficiency =", efficiency, "%")
