@@ -1,0 +1,7 @@
+N = float(input("Enter number of turns: "))
+I = float(input("Enter current: "))
+L = float(input("Enter coil length in meters: "))
+
+H = (N * I) / L
+
+print("Magnetic Field Strength =", H, "A/m")
