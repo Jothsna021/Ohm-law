@@ -1,0 +1,7 @@
+V1 = float(input("Enter voltage V1: "))
+V2 = float(input("Enter voltage V2: "))
+V3 = float(input("Enter voltage V3: "))
+
+V = V1 + V2 + V3
+
+print("Total Voltage =", V, "Volts")
