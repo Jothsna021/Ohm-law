@@ -1,0 +1,6 @@
+Q = float(input("Enter charge in Coulombs: "))
+C = float(input("Enter capacitance in Farads: "))
+
+V = Q / C
+
+print("Capacitor Voltage =", V, "Volts")
