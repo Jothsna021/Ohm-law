@@ -1,0 +1,6 @@
+C = float(input("Enter capacitance in Farads: "))
+V = float(input("Enter voltage: "))
+
+Q = C * V
+
+print("Charge =", Q, "Coulombs")
