@@ -1,0 +1,8 @@
+rho = 1.68e-8
+
+L = float(input("Enter wire length in meters: "))
+A = float(input("Enter area in square meters: "))
+
+R = rho * L / A
+
+print("Wire Resistance =", R, "Ohms")
