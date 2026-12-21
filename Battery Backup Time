@@ -1,0 +1,6 @@
+Ah = float(input("Enter battery capacity in Ah: "))
+I = float(input("Enter load current in Amps: "))
+
+time = Ah / I
+
+print("Backup Time =", time, "Hours")
