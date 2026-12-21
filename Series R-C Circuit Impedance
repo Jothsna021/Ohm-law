@@ -1,0 +1,8 @@
+import math
+
+R = float(input("Enter resistance: "))
+Xc = float(input("Enter capacitive reactance: "))
+
+Z = math.sqrt(R**2 + Xc**2)
+
+print("Impedance =", Z, "Ohms")
