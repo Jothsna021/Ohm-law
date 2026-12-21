@@ -1,0 +1,8 @@
+n = int(input("Enter number of resistors: "))
+total = 0
+
+for i in range(n):
+    r = float(input("Enter resistance: "))
+    total += 1/r
+
+print("Equivalent resistance =", 1/total, "Ohms")
