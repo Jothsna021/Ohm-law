@@ -1,0 +1,8 @@
+rho = float(input("Enter air density: "))
+area = float(input("Enter swept area: "))
+velocity = float(input("Enter wind speed: "))
+cp = float(input("Enter power coefficient: "))
+
+power = 0.5 * rho * area * velocity**3 * cp
+
+print("Wind Turbine Power =", power, "Watts")
