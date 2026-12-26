@@ -1,0 +1,9 @@
+p = int(input("Enter number of poles: "))
+phi = float(input("Enter flux per pole: "))
+z = int(input("Enter total armature conductors: "))
+n = float(input("Enter speed in RPM: "))
+a = int(input("Enter parallel paths: "))
+
+E = (p * phi * z * n) / (60 * a)
+
+print("Generated EMF =", E, "Volts")
