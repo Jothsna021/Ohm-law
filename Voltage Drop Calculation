@@ -1,0 +1,6 @@
+i = float(input("Enter current: "))
+r = float(input("Enter resistance: "))
+
+v = i * r
+
+print("Voltage Drop =", v, "Volts")
