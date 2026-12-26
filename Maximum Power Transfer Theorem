@@ -1,0 +1,6 @@
+v = float(input("Enter source voltage: "))
+r = float(input("Enter source resistance: "))
+
+p = (v ** 2) / (4 * r)
+
+print("Maximum Power =", p, "Watts")
