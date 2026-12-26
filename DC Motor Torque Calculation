@@ -1,0 +1,11 @@
+import math
+
+p = int(input("Enter number of poles: "))
+phi = float(input("Enter flux per pole: "))
+z = int(input("Enter armature conductors: "))
+ia = float(input("Enter armature current: "))
+a = int(input("Enter parallel paths: "))
+
+T = (p * phi * z * ia) / (2 * math.pi * a)
+
+print("Motor Torque =", T, "Nm")
