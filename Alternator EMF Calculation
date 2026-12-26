@@ -1,0 +1,8 @@
+f = float(input("Enter frequency: "))
+t = int(input("Enter turns per phase: "))
+phi = float(input("Enter flux per pole: "))
+kw = float(input("Enter winding factor: "))
+
+E = 4.44 * kw * f * phi * t
+
+print("Alternator EMF =", E, "Volts")
